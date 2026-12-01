@@ -2,13 +2,13 @@ name: Deploy
 
 on:
   push:
-#    branches:
-#      - main
+    branches:
+      - main
 
 jobs:
   deploy:
     name: deploy
-#    if: github.repository == 'RetroAchievements/docs'
+    if: github.repository == 'RetroAchievements/docs'
     runs-on: ubuntu-latest
     steps:
       - name: Checkout code
