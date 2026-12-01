@@ -7,6 +7,8 @@ description: Comprehensive requirements for emulators to achieve hardcore compli
 
 This page outlines the comprehensive requirements that emulators must meet to be considered hardcore-compliant with RetroAchievements. These requirements ensure fair play, proper functionality, and consistent experience across all platforms. Hardcore-compliant emulators are approved for the competitive hardcore-mode leaderboard. They are also listed on our [Downloads page](https://retroachievements.org/downloads), providing a steady and stable stream of free traffic.
 
+To begin the process of applying for hardcore verification, please send an on-site DM to the [RAdmin](https://retroachievements.org/user/RAdmin) account.
+
 ## A. RetroAchievements Features
 
 RetroAchievements features must work as intended:
