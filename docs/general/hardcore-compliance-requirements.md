@@ -63,7 +63,7 @@ Emulators discovered to have previously identified as another client (eg: due to
 
 ## D. Eligibility Timeline
 
-The emulator, or the parent emulator it is forked from, must have been publicly available for at least 6 months before it will be considered for hardcore compliance approval. This period begins from the emulator's first public release (not private/closed betas) and allows time to establish a track record of stability, community trust, and adherence to these requirements.
+The emulator, as well as new forks of an emulator must have been publicly available for at least 6 months before it will be considered for hardcore compliance approval. This period begins from the emulator's first public release (not private/closed betas) and allows time to establish a track record of stability, community trust, and adherence to these requirements.
 
 ## E. Defaults and UX
 
