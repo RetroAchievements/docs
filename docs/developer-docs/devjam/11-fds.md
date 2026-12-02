@@ -39,9 +39,15 @@ You can see the list of games and progress of each goal [here](https://docs.goog
 
 ### Start Date
 
-- 36 sets (1 hack, 1 prototype, 2 unlicensed)
+- 36 sets (32 licensed, 2 unlicensed, 1 hack, and 1 prototype)
 - 1,254 achievements
 - 225 leaderboards
+
+### Launch Date
+
+- 69 sets (65 licensed, 2 unlicensed, 1 homebrew, and 1 prototype)
+- 1,557 achievements
+- 489 leaderboards
 
 ## See Also
 
