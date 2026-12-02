@@ -13,7 +13,7 @@ There are 2 types of jams:
 - **Catch-up Jams** feature a mixture of consoles that appeared in previous jams.
 
 ::: tip PlayJam
-DevJam has a sister ongoing event called PlayJam that runs concurrently. PlayJam features the sets released from the previous quarter’s DevJam event period.
+DevJam has an ongoing sister event called PlayJam that runs concurrently. PlayJam features the sets released from the previous quarter’s DevJam event period.
 :::
 
 ## Goals
