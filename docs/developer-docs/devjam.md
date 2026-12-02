@@ -1,6 +1,6 @@
 ---
 title: DevJam
-description: Describes goals and rules for the DevJam developer event
+description: Describes goals and rules of the developer event called DevJam
 ---
 # DevJam
 
