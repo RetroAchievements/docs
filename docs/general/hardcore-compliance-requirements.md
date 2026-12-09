@@ -48,9 +48,11 @@ EmulatorName/v1.0.0 (OSName 10.0) core_name/v0.5.0
 
 Our user agent format has three segments:
 
-- A. **Required.** The emulator name and version. Versions must be numeric and incrementing, with the exception of an optional "v" prefix.
-- B. Optional. The operating system name and version.
+- A. **Required.** The emulator name and version. Versions must be numeric and incrementing, with the exception of an optional "v" prefix. Do not include a `/` inside the emulator name itself (use a hyphen instead if needed), as `/` separates the client name from its version.
+- B. Optional. The operating system name and version. Reserve parentheses `(...)` for OS information only (not commit hashes or other metadata).
 - C. Optional, but **strongly advised if the emulator supports multiple cores.** The core name and version. Versions should ideally be numeric or follow semver conventions.
+
+Send the exact same user agent header on all Connect API requests in a session.
 
 These are examples of valid user agents:
 

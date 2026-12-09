@@ -80,6 +80,10 @@ function sidebarGeneral(): DefaultTheme.SidebarItem[] {
           link: "/general/standalone-support",
         },
         {
+          text: "Recomps & Decomps",
+          link: "/general/recomps-and-decomps",
+        },
+        {
           text: "How RA Works",
           link: "/general/how-ra-works",
         },
