@@ -19,7 +19,7 @@ Standalone support for a game has strict non-negotiable requirements that must b
   - Alternatively, the proposer may suggest a standalone while being a Junior Developer or a regular user, but must do so with the support of a RetroAchievements Developer who will be in charge of set design.
 - You must be able to enforce Hardcore restrictions as shown in the [Global Leaderboard and Achievement Hunting Rules](https://docs.retroachievements.org/guidelines/users/global-leaderboard-and-achievement-hunting-rules.html). Such examples include black/whitelisting other mods and/or cheats that reduce the challenge of achievements, or disallowing multiplayer to prevent unfair advantages. These advantages should only be reserved for Casual mode players, if applicable.
 - We expect you to have knowledge of the tools required to add Standalone support to a game. This varies depending on the game you are working on, with some games requiring expertise with programming languages such as C#, while other games may require extensive modding tools available which can be leveraged for developing an achievement set. Please also check out the [Standalone Integration guide](https://api-docs.retroachievements.org/connect/standalone.html) to find out how to connect your standalone project to RetroAchievements.
-- Decompilations, recompilations, and other unofficial ports are not eligible for standalone sets.
+- Decompilations, recompilations, and other unofficial ports are not eligible for separate standalone sets, as they can integrate directly with existing RetroAchievements sets in casual mode. See [Recomps & Decomps](/general/recomps-and-decomps) for details.
 
 ### What Do We Look for in Standalone Support
 
