@@ -2,6 +2,7 @@
 	"$schema": "node_modules/wrangler/config-schema.json",
 	"name": "ra-docs",
 	"compatibility_date": "2026-11-02",
+	"workers_dev": false,
 	"assets": {
 		"directory": "docs/.vitepress/dist",
 		"html_handling": "drop-trailing-slash",

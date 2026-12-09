@@ -5,7 +5,6 @@
 /Users-Code-of-Conduct /guidelines/users/code-of-conduct 301
 /Global-Leaderboard-and-Achievement-Hunting-Rules /guidelines/users/global-leaderboard-and-achievement-hunting-rules 301
 /Developers-Code-of-Conduct /guidelines/developers/code-of-conduct 301
-/Creating-Entries /guidelines/developers/creating-entries 301
 /Claims-System /guidelines/developers/claims-system 301
 /Handling-Tickets /guidelines/developers/handling-tickets 301
 /Achievement-Set-Requirements /guidelines/content/achievement-set-requirements 301
@@ -14,7 +13,6 @@
 /Badge-and-Icon-Creation /guidelines/content/badge-and-icon-guidelines 301
 /Achievement-Development-Overview /developer-docs/achievement-development-overview 301
 /Set-Plagiarism /guidelines/content/set-plagiarism 301
-/Naming-Conventions /guidelines/content/naming-conventions 301
 /Writing-Policy /guidelines/content/writing-policy 301
 /Code-Notes /guidelines/content/code-notes 301
 /Editing-Leaderboards /guidelines/content/editing-leaderboards 301
@@ -68,8 +66,6 @@
 /Circumvent-the-Problem-of-a-Counter-Incrementing-Twice-in-the-Same-Frame /developer-docs/real-examples/circumvent-the-problem-of-a-counter-incrementing-twice-in-the-same-frame 301
 /Creating-a-Timer-with-Reset-If-Hits-based-on-the-Speed-of-the-Game /developer-docs/real-examples/creating-a-timer-with-reset-if-hits-based-on-the-speed-of-the-game 301
 /Using-Add-Source-and-Deltas-for-Collectibles-or-Similar-Achievements /developer-docs/real-examples/using-add-source-and-deltas-for-collectibles-and-similar-achievements 301
-/Pause-Until%E2%80%90Using-Pause-If-to-Prevent-Achievement-Processing-Until-Some-Condition-is-Met /developer-docs/real-examples/pause-until-using-pause-if-to-prevent-achievement-processing-until-some-condition-is-met 301
-/Set-Development-Roadmap /developer-docs/set-development-roadmap 301
 /Achievement-Templates /developer-docs/achievement-templates 301
 /Tips-and-Tricks /developer-docs/tips-and-tricks 301
 /Leaderboards /developer-docs/leaderboards 301
@@ -79,7 +75,6 @@
 /Emulator-Hotkeys-for-Developers /developer-docs/emulator-hotkeys-for-developers 301
 /libretro-core-support /developer-docs/libretro-core-support 301
 /Achievement-Logic-Features /orphaned/achievement-logic-features 301
-/Combining-Flags /orphaned/combining-flags 301
 /DevQuests /developer-docs/devquests 301
 /Rollouts /developer-docs/rollouts 301
 /Why-you-shouldn%27t-use-the-load-state-feature /orphaned/load-state-feature 301
