@@ -76,7 +76,7 @@ The [Real Examples](/developer-docs/real-examples) and [Achievement Templates](/
 
 ## Requesting a Code Review
 
-After creating the achievement set, publish it to Unofficial and then create a post in `#jr-devs-requests`. Follow all of the requirements for [requesting a Code Review.](/developer-docs/jr-dev-rules.html#code-review-requests)
+After creating the achievement set, publish it to Unofficial and then create a post in `#jr-devs-requests`. Follow all of the requirements for [requesting a Code Review.](/developer-docs/jr-dev-rules#code-review-requests)
 
 ## When Will I Be Promoted to Developer?
 

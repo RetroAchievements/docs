@@ -1,9 +1,13 @@
-import { type HeadConfig, defineConfig } from "vitepress";
+import { readdir, readFile } from "node:fs/promises";
+import { join } from "node:path";
+import { type HeadConfig, type SiteConfig, defineConfig } from "vitepress";
 
 export const shared = defineConfig({
   // Metadata
   title: "RetroAchievements",
   titleTemplate: ":title | RetroAchievements Docs",
+  cleanUrls: true,
+  buildEnd: failOnHtmlLinks,
 
   // SEO
   head: getHeadTags(),
@@ -66,4 +70,29 @@ function getHeadTags(): HeadConfig[] {
   tags.push(["script", { src: "https://plausible.retroachievements.org/psa3.js", defer: "", "data-domain": "docs.retroachievements.org" }]);
 
   return tags;
+}
+
+const htmlPageLink = /href="((?:https:\/\/docs\.retroachievements\.org)?\/(?!\/)[^"#?]*\.html)/g;
+
+async function failOnHtmlLinks(siteConfig: SiteConfig) {
+  const problems: string[] = [];
+
+  for (const file of await readdir(siteConfig.outDir, { recursive: true })) {
+    if (!file.endsWith(".html")) continue;
+
+    const html = await readFile(join(siteConfig.outDir, file), "utf8");
+    for (const [, href] of html.matchAll(htmlPageLink)) {
+      problems.push(`  docs/${file.replace(/\.html$/, ".md")}: ${href}`);
+    }
+  }
+
+  if (problems.length > 0) {
+    throw new Error(
+      [
+        "Links to docs pages must not end in .html. Write /developer-docs/tips-and-tricks, not /developer-docs/tips-and-tricks.html.",
+        "See https://docs.retroachievements.org/general/contributing-to-the-docs#links",
+        ...problems,
+      ].join("\n"),
+    );
+  }
 }
