@@ -1,0 +1,4 @@
+# Cloudflare applies these to every response: https://developers.cloudflare.com/workers/static-assets/headers/
+/*
+  X-Frame-Options: SAMEORIGIN
+  X-Content-Type-Options: nosniff
