@@ -40,7 +40,7 @@ In many cases support for a console is dictated by the emulator/core developer a
 
 For more information on specific consoles, you can check here: [System X When?](/orphaned/system-x-wen)
 
-For a list of currently unsupported cores and consoles, see [Unsupported Emulators and Cores](/developer-docs/unsupported-emulators-and-cores.html).
+For a list of currently unsupported cores and consoles, see [Unsupported Emulators and Cores](/developer-docs/unsupported-emulators-and-cores).
 
 ### How do I request an achievement set?
 

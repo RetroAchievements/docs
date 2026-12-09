@@ -63,12 +63,12 @@ Are grammar and capitalization not your strong suit? Having trouble coming up wi
 ## Achievements have unique badges
 
 - Badges cannot be temporary before getting into the backlog
-- [The use of image generators is prohibited](https://docs.retroachievements.org/guidelines/content/badge-and-icon-guidelines.html#ai-generated-art-policy)
+- [The use of image generators is prohibited](/guidelines/content/badge-and-icon-guidelines#ai-generated-art-policy)
 
 ## The set has an appropriate Rich Presence
 
 - Read the [Rich Presence ](/developer-docs/rich-presence) document to learn more.
-- [Condition Syntax](/developer-docs/condition-syntax.html) will also be of help.
+- [Condition Syntax](/developer-docs/condition-syntax) will also be of help.
 - It's a good opportunity to learn to use macros and conditionals.
 
 ## Achievements are ordered logically
