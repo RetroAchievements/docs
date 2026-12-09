@@ -13,7 +13,7 @@ Developers of game recompilations, decompilations, and unofficial ports are welc
 
 If you are adding RetroAchievements support to a recompilation or decompilation, please follow these requirements:
 
-- **Casual mode only**: Do not submit hardcore unlocks or leaderboard entries (leaderboards are hardcore-only). If you are using `rcheevos`, note that `rc_client` enables hardcore **by default**—you must call `rc_client_set_hardcore_enabled(client, 0)` immediately after `rc_client_create(...)` and never call it with `1`.
+- **Casual mode only**: Do not submit hardcore unlocks or leaderboard entries (leaderboards are hardcore-only). If you are using `rcheevos`, note that `rc_client` enables hardcore **by default**. You must call `rc_client_set_hardcore_enabled(client, 0)` immediately after `rc_client_create(...)` and never call it with `1`.
 - **Use existing sets as-is**: Connect to the existing RetroAchievements set for the original game. Recompilations and decompilations are not eligible for separate standalone sets for the time being.
 - **Send a clear, unique User-Agent header**: Identify your project on every API call using the format below.
 
