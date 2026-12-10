@@ -48,6 +48,17 @@ ClientName/1.0.0 (OSName) optional_key/value
 Send the exact same `User-Agent` header on all API requests (`login`, `startsession`, `ping`, `awardachievement`, etc.), as player sessions are grouped by User-Agent.
 :::
 
+### Registering Your User-Agent
+
+Casual mode integrations do not require approval, but connecting to our API with an unrecognized `User-Agent` will always show an **"Unknown Emulator"** warning achievement.
+
+When your `User-Agent` string is ready, send an on-site DM to [RAdmin](https://retroachievements.org/user/RAdmin) with:
+
+- Your `User-Agent` string (including the exact `client` name segment).
+- Optionally, a link to your project repository or integration pull request.
+
+RAdmin will add an entry for your `User-Agent` in the database to clear the "Unknown Emulator" warning.
+
 ## Recommended Integration & UX
 
 - **Use `rcheevos` (`rc_client`)**: We strongly recommend integrating via [rcheevos](https://github.com/RetroAchievements/rcheevos). `rc_client` handles authentication tokens, session heartbeats, rich presence, validation hashes, badge/unlock requests, and multiset support out of the box.
