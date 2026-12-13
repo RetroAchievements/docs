@@ -28,7 +28,7 @@ The following restrictions and limitations apply:
 - The set maintainer will set a reasonable time limit for the tester to complete the set.
 - The set maintainer has sole discretion to add additional testers.
 - The set maintainer may set additional requirements at their discretion.
-- A player may only be engaged in one Player Compability Testing at any given time.
+- A tester may only conduct one compatibility test at a time.
 
 ### Step 1 - The Player's Request
 Players must include the following information in their first message to request a compatibility test:
