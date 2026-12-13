@@ -43,7 +43,7 @@ Shared accounts used by their respective team members:
 - [QATeam](https://retroachievements.org/user/QATeam)
 - [RAArtTeam](https://retroachievements.org/user/RAArtTeam)
 - [RAdmin](https://retroachievements.org/user/RAdmin)
-- [RACheats](https://retroachievements.org/user/RCheats)
+- [RACheats](https://retroachievements.org/user/RACheats)
 - [RAEvents](https://retroachievements.org/user/RAEvents)
 - [RANews](https://retroachievements.org/user/RANews)
 - [TheUnwanted](https://retroachievements.org/user/TheUnwanted)
@@ -110,10 +110,13 @@ The team responsible for ensuring the overall quality of achievement sets: inclu
 - [ChaoticAdventure](https://retroachievements.org/user/ChaoticAdventure)
 - [Cnat](https://retroachievements.org/user/Cnat)
 - [Darky](https://retroachievements.org/user/Darky)
+- [KiwiTaco](https://retroachievements.org/user/KiwiTaco)
+- [Prims](https://retroachievements.org/user/Prims)
+- [Siallus](https://retroachievements.org/user/Siallus)
 - [Souzooka](https://retroachievements.org/user/Souzooka)
 - [siouxerskate](https://retroachievements.org/user/siouxerskate)
 - [suspect15](https://retroachievements.org/user/suspect15)
-- [Sutarion](https://retroachievements.org/user/Sutarion)
+- [Verros](https://retroachievements.org/user/Verros)
 - [Whithbrin](https://retroachievements.org/user/Whithbrin)
 - [xClawz](https://retroachievements.org/user/xClawz)
 
@@ -125,24 +128,22 @@ The team responsible for investigating cheating reports.
 
 The team responsible for helping Jr. Devs learn how to make achievements sets and review their work to ensure their understanding is enough to make sets on their own:
 
-- [authorblues](https://retroachievements.org/user/authorblues)
-- [cdpowe](https://retroachievements.org/user/cdpowe)
-- [ChaoticAdventure](https://retroachievements.org/user/ChaoticAdventure)
-- [CySlaytor](https://retroachievements.org/user/CySlaytor)
-- [Goodbite](https://retroachievements.org/user/Goodbite)
+- [coyoacan](https://retroachievements.org/user/coyoacan)
 - [Homuki](https://retroachievements.org/user/Homuki)
 - [Layton](https://retroachievements.org/user/Layton)
 - [lonegraywolf2000](https://retroachievements.org/user/lonegraywolf2000)
-- [OpheliaEnigma](https://retroachievements.org/user/OpheliaEnigma)
 - [Pilzkopf](https://retroachievements.org/user/Pilzkopf)
 - [pinguupinguu](https://retroachievements.org/user/pinguupinguu)
 - [Prims](https://retroachievements.org/user/Prims)
 - [Salva64bits](https://retroachievements.org/user/Salva64bits)
+- [Siallus](https://retroachievements.org/user/Siallus)
 - [Souzooka](https://retroachievements.org/user/Souzooka)
 - [TheMysticalOne](https://retroachievements.org/user/TheMysticalOne)
+- [TheXIIIthX](https://retroachievements.org/user/TheXIIIthX)
 - [WheelsAndWhirls](https://retroachievements.org/user/WheelsAndWhirls)
 - [Yanbetari](https://retroachievements.org/user/Yanbetari)
 - [zaydoc](https://retroachievements.org/user/zaydoc)
+- [ZintheDestroyr](https://retroachievements.org/user/ZintheDestroyr)
 
 ### Tech Team
 

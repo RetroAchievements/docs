@@ -6,7 +6,7 @@ description: Comprehensive guide to hardcore compliance and compatibility for Re
 # Emulator Support
 
 ::: info
-This page focuses on hardcore-compliant emulators. For detailed compliance requirements, see the [Hardcore Compliance Requirements](/general/hardcore-compliance-requirements) page. For extensive notes on unsupported emulators and cores, check the [unsupported emulators page](/developer-docs/unsupported-emulators-and-cores).
+This page focuses on hardcore-compliant emulators. For detailed compliance requirements, see the [Hardcore Compliance Requirements](/general/hardcore-compliance-requirements) page. For integration in recompilations and decompilations, see [Recomps & Decomps](/general/recomps-and-decomps). For extensive notes on unsupported emulators and cores, check the [unsupported emulators page](/developer-docs/unsupported-emulators-and-cores).
 :::
 
 libretro cores can be played on the following hardcore-compliant frontends. You can find each of them on the [Downloads page](https://retroachievements.org/downloads), listing all cores available for them:
@@ -407,7 +407,7 @@ These cores appear to still have unmapped RAM.
 
 | Name       | Type          | Notes |
 | :--------- | :------------ | :---- |
-| **Uzebox** | libretro core |       |
+| **Uzem**   | libretro core |       |
 | **Uzem**   | BizHawk core  |       |
 
 ### Vectrex
@@ -444,7 +444,7 @@ These cores appear to still have unmapped RAM.
 
 ### WonderSwan (Color)
 
-| Name             | Type          | Notes                       |
-| :--------------- | :------------ | :-------------------------- |
-| **Beetle Cygne** | libretro core |                             |
-| **Cygne**        | BizHawk core  | Mednafen fork specifically. |
+| Name                  | Type          | Notes                       |
+| :-------------------- | :------------ | :-------------------------- |
+| **Beetle Wonderswan** | libretro core |                             |
+| **Cygne**             | BizHawk core  | Mednafen fork specifically. |

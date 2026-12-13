@@ -7,6 +7,8 @@ description: Comprehensive requirements for emulators to achieve hardcore compli
 
 This page outlines the comprehensive requirements that emulators must meet to be considered hardcore-compliant with RetroAchievements. These requirements ensure fair play, proper functionality, and consistent experience across all platforms. Hardcore-compliant emulators are approved for the competitive hardcore-mode leaderboard. They are also listed on our [Downloads page](https://retroachievements.org/downloads), providing a steady and stable stream of free traffic.
 
+To begin the process of applying for hardcore verification, please send an on-site DM to the [RAdmin](https://retroachievements.org/user/RAdmin) account.
+
 ## A. RetroAchievements Features
 
 RetroAchievements features must work as intended:
@@ -46,9 +48,11 @@ EmulatorName/v1.0.0 (OSName 10.0) core_name/v0.5.0
 
 Our user agent format has three segments:
 
-- A. **Required.** The emulator name and version. Versions must be numeric and incrementing, with the exception of an optional "v" prefix.
-- B. Optional. The operating system name and version.
+- A. **Required.** The emulator name and version. Versions must be numeric and incrementing, with the exception of an optional "v" prefix. Do not include a `/` inside the emulator name itself (use a hyphen instead if needed), as `/` separates the client name from its version.
+- B. Optional. The operating system name and version. Reserve parentheses `(...)` for OS information only (not commit hashes or other metadata).
 - C. Optional, but **strongly advised if the emulator supports multiple cores.** The core name and version. Versions should ideally be numeric or follow semver conventions.
+
+Send the exact same user agent header on all Connect API requests in a session.
 
 These are examples of valid user agents:
 
@@ -63,7 +67,7 @@ Emulators discovered to have previously identified as another client (eg: due to
 
 ## D. Eligibility Timeline
 
-The emulator, or the parent emulator it is forked from, must have been publicly available for at least 6 months before it will be considered for hardcore compliance approval. This period begins from the emulator's first public release (not private/closed betas) and allows time to establish a track record of stability, community trust, and adherence to these requirements.
+The emulator, as well as new forks of an emulator must have been publicly available for at least 6 months before it will be considered for hardcore compliance approval. This period begins from the emulator's first public release (not private/closed betas) and allows time to establish a track record of stability, community trust, and adherence to these requirements.
 
 ## E. Defaults and UX
 

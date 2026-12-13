@@ -141,3 +141,6 @@ docs/.vitepress/dist
 /.vscode
 
 **/.claude/settings.local.json
+
+.wrangler/
+worker-configuration.d.ts

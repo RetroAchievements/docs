@@ -80,6 +80,10 @@ function sidebarGeneral(): DefaultTheme.SidebarItem[] {
           link: "/general/standalone-support",
         },
         {
+          text: "Recomps & Decomps",
+          link: "/general/recomps-and-decomps",
+        },
+        {
           text: "How RA Works",
           link: "/general/how-ra-works",
         },
@@ -189,6 +193,10 @@ function sidebarGuidelines(): DefaultTheme.SidebarItem[] {
           link: "/guidelines/developers/handling-tickets",
         },
         {
+          text: "Refactoring Requirements",
+          link: "/guidelines/developers/refactor-requirements",
+        },
+        {
           text: "Maintainership Role",
           link: "/guidelines/developers/maintainership",
         },
@@ -235,7 +243,7 @@ function sidebarGuidelines(): DefaultTheme.SidebarItem[] {
           link: "/guidelines/content/writing-policy",
         },
         {
-          text: "Badge and Icon Guidelines",
+          text: "Banner, Badge, and Icon Guidelines",
           link: "/guidelines/content/badge-and-icon-guidelines",
         },
         {
@@ -273,10 +281,6 @@ function sidebarGuidelines(): DefaultTheme.SidebarItem[] {
         {
           text: "Subset Design",
           link: "/guidelines/content/subset_design",
-        },
-        {
-          text: "Refactoring Requirements",
-          link: "/guidelines/content/refactor-requirements",
         },
         {
           text: "Working with the Right ROM",
