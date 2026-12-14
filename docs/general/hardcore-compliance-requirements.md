@@ -129,7 +129,7 @@ Confirm all of the following before requesting hardcore verification:
 - Your emulator, or any new fork of an emulator, has been publicly available for at least 6 months from its first public release. See [Section D](#d-eligibility-timeline). Private and closed betas do not count and are not considered for this requirement.
 - Your integration satisfies every requirement in Sections A through F, and none of the auto-fail criteria in [Section G](#g-auto-fail-criteria) apply.
 - Your client sends a unique, stable `User-Agent` in the format described in [Section C](#c-identity-and-integrity-of-the-client) on every Connect API request.
-- If your client is a libretro frontend, you check `rc_libretro_is_system_allowed`, block or disable hardcore when disallowed core settings from `rc_libretro_get_disallowed_settings` or `rc_libretro_get_disallowed_settings_for_system` are active, handle `RC_CLIENT_EVENT_RESET`, and include the core name and version in your `User-Agent`.
+- If your client is a libretro frontend, you check `rc_libretro_is_system_allowed`, block or disable hardcore when disallowed core settings from `rc_libretro_get_disallowed_settings` or `rc_libretro_get_disallowed_settings_for_system` are active, and include the core name and version in your `User-Agent`.
 
 ### How to Submit
 
