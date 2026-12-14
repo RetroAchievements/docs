@@ -114,9 +114,9 @@ The following emulators are permanently banned from hardcore verification on Ret
 
 Any emulator can integrate RetroAchievements in **casual mode** without prior approval. You do not need to wait for verification before shipping casual mode support.
 
-While an emulator is unverified, the RetroAchievements server treats its `User-Agent` as an unknown client. Players see an "Unknown Emulator" warning achievement, and the server automatically downgrades any hardcore unlock requests to casual. Because of that downgrade, you may want to hide or disable hardcore mode in public releases until your emulator is approved so players don't get confused.
+While a client is unverified, our server treats its `User-Agent` as an unknown client. If a player enables hardcore mode, they will see an "Unknown Emulator" warning achievement popup appear, and our server will automatically downgrade any hardcore unlock requests to casual mode. To avoid confusing players, hide or disable hardcore mode in public releases until your emulator or client is approved.
 
-If you want to clear the "Unknown Emulator" warning for a casual-only integration, send an on-site message to [RAdmin](https://retroachievements.org/messages/create?to=RAdmin) with your `User-Agent` string and a link to your project. RAdmin can register your client as casual-only. You can do this while waiting out the 6-month eligibility window, or for an emulator that will remain casual-only.
+Client registration is optional for casual mode. If you want us to recognize your emulator instead of treating its `User-Agent` as unknown, send an on-site message to [RAdmin](https://retroachievements.org/messages/create?to=RAdmin) with your `User-Agent` string and a link to your project. We can add your `User-Agent` as a casual-only client.
 
 ::: info Recompilations, Decompilations, and Unofficial Ports
 Hardcore mode is not currently supported for game recompilations, decompilations, or unofficial ports. See the [Recomps & Decomps](/general/recomps-and-decomps) page for casual mode integration guidelines.
@@ -129,7 +129,7 @@ Confirm all of the following before requesting hardcore verification:
 - Your emulator, or any new fork of an emulator, has been publicly available for at least 6 months from its first public release. See [Section D](#d-eligibility-timeline). Private and closed betas do not count and are not considered for this requirement.
 - Your integration satisfies every requirement in Sections A through F, and none of the auto-fail criteria in [Section G](#g-auto-fail-criteria) apply.
 - Your client sends a unique, stable `User-Agent` in the format described in [Section C](#c-identity-and-integrity-of-the-client) on every Connect API request.
-- If your client is a libretro frontend, you check `rc_libretro_is_system_allowed`, block or disable hardcore when disallowed core settings from `rc_libretro_get_disallowed_settings` or `rc_libretro_get_disallowed_settings_for_system` are active, handle `RC_CLIENT_EVENT_RESET`, and include the core name and version in your `User-Agent`.
+- If your client is a libretro frontend, you check `rc_libretro_is_system_allowed`, block or disable hardcore when disallowed core settings from `rc_libretro_get_disallowed_settings` or `rc_libretro_get_disallowed_settings_for_system` are active, and include the core name and version in your `User-Agent`.
 
 ### How to Submit
 
