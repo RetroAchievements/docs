@@ -1,13 +1,15 @@
 ---
 title: Hardcore Compliance Requirements
-description: Comprehensive requirements for emulators to achieve hardcore compliance with RetroAchievements, including feature support, rules enforcement, and technical specifications.
+description: Requirements for emulators to achieve hardcore compliance with RetroAchievements, plus the process for submitting an emulator for hardcore verification.
 ---
 
 # Hardcore Compliance Requirements
 
 This page outlines the comprehensive requirements that emulators must meet to be considered hardcore-compliant with RetroAchievements. These requirements ensure fair play, proper functionality, and consistent experience across all platforms. Hardcore-compliant emulators are approved for the competitive hardcore-mode leaderboard. They are also listed on our [Downloads page](https://retroachievements.org/downloads), providing a steady and stable stream of free traffic.
 
-To begin the process of applying for hardcore verification, please send an on-site DM to the [RAdmin](https://retroachievements.org/user/RAdmin) account.
+You do not need approval to integrate RetroAchievements in casual mode. When your emulator meets the requirements below and is ready for review, follow [Submitting for Hardcore Verification](#submitting-for-hardcore-verification).
+
+[[toc]]
 
 ## A. RetroAchievements Features
 
@@ -105,6 +107,43 @@ Any one of these will lead to an **automatic rejection** of the emulator for har
 The following emulators are permanently banned from hardcore verification on RetroAchievements. Tickets from these emulators will be closed, and players found to be using these emulators in hardcore mode will be untracked.
 
 - **Afterplay.** Temporarily shipped a cheat tool accessible to hardcore players, violating Section B. After a 6-month hardcore verification suspension, the emulator was modified by its developer to bypass the suspension, violating Section C and triggering auto-fail criteria under Section G.
+
+## Submitting for Hardcore Verification
+
+### Casual Mode Does Not Require Approval
+
+Any emulator can integrate RetroAchievements in **casual mode** without prior approval. You do not need to wait for verification before shipping casual mode support.
+
+While an emulator is unverified, the RetroAchievements server treats its `User-Agent` as an unknown client. Players see an "Unknown Emulator" warning achievement, and the server automatically downgrades any hardcore unlock requests to casual. Because of that downgrade, you may want to hide or disable hardcore mode in public releases until your emulator is approved so players don't get confused.
+
+If you want to clear the "Unknown Emulator" warning for a casual-only integration, send an on-site message to [RAdmin](https://retroachievements.org/messages/create?to=RAdmin) with your `User-Agent` string and a link to your project. RAdmin can register your client as casual-only. You can do this while waiting out the 6-month eligibility window, or for an emulator that will remain casual-only.
+
+::: info Recompilations, Decompilations, and Unofficial Ports
+Hardcore mode is not currently supported for game recompilations, decompilations, or unofficial ports. See the [Recomps & Decomps](/general/recomps-and-decomps) page for casual mode integration guidelines.
+:::
+
+### Before You Apply
+
+Confirm all of the following before requesting hardcore verification:
+
+- Your emulator, or any new fork of an emulator, has been publicly available for at least 6 months from its first public release. See [Section D](#d-eligibility-timeline). Private and closed betas do not count and are not considered for this requirement.
+- Your integration satisfies every requirement in Sections A through F, and none of the auto-fail criteria in [Section G](#g-auto-fail-criteria) apply.
+- Your client sends a unique, stable `User-Agent` in the format described in [Section C](#c-identity-and-integrity-of-the-client) on every Connect API request.
+- If your client is a libretro frontend, you check `rc_libretro_is_system_allowed`, block or disable hardcore when disallowed core settings from `rc_libretro_get_disallowed_settings` or `rc_libretro_get_disallowed_settings_for_system` are active, handle `RC_CLIENT_EVENT_RESET`, and include the core name and version in your `User-Agent`.
+
+### How to Submit
+
+Send an on-site direct message to [RAdmin](https://retroachievements.org/messages/create?to=RAdmin) on the RetroAchievements website. Do not submit verification requests by opening GitHub issues on `rcheevos`, `RAWeb`, or `docs`, and do not submit them in Discord channels.
+
+### What to Include
+
+In your message, include links to your website, code repository if it's open source, and a public download URL. If the emulator is paid, explain how reviewers can access a test build. Also include a date or link confirming at least 6 months of public availability, plus the console(s) and core(s) supported for achievements.
+
+Include your exact `User-Agent` string, the minimum hardcore-compliant version, and any prior `User-Agent` history required by [Section C](#c-identity-and-integrity-of-the-client). Where applicable under [Section F](#f-transparency-and-legality), include links to your privacy policy, FOSS core licenses, and monetization disclosure.
+
+### What Happens Next
+
+Our team will test your emulator against Sections A through G and follow up in your RAdmin message thread. Once approved, RAdmin registers your `User-Agent` with the minimum compliant version and lists your emulator on the [Downloads page](https://retroachievements.org/downloads). If a later release introduces a hardcore compliance bug, let RAdmin know so the minimum version can be updated once a fix ships.
 
 ::: warning Important
 Meeting these requirements is essential for an emulator to be listed as hardcore-compliant on RetroAchievements. We reserve the right to periodically re-evaluate compliant emulators for continued compliance. Failure to maintain compliance may result in removal from the approved emulators list and our Downloads page.
