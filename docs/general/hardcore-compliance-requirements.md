@@ -141,6 +141,8 @@ In your message, include links to your website, code repository if it's open sou
 
 Include your exact `User-Agent` string, the minimum hardcore-compliant version, and any prior `User-Agent` history required by [Section C](#c-identity-and-integrity-of-the-client). Where applicable under [Section F](#f-transparency-and-legality), include links to your privacy policy, FOSS core licenses, and monetization disclosure.
 
+Keep your message concise. Every request is read by human volunteers. Walls of AI-generated text waste everyone's time. If we receive an overly-verbose AI-generated message, we may ask you to rewrite the message in your own words before we're willing to read it. Translation tools are fine.
+
 ### What Happens Next
 
 Our team will test your emulator against Sections A through G and follow up in your RAdmin message thread. Once approved, RAdmin registers your `User-Agent` with the minimum compliant version and lists your emulator on the [Downloads page](https://retroachievements.org/downloads). If a later release introduces a hardcore compliance bug, let RAdmin know so the minimum version can be updated once a fix ships.

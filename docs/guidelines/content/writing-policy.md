@@ -347,3 +347,9 @@ Username references are a good way to acknowledge the work of a fellow user in t
 **Users retain full control over the use of their name.** They have the right to request that their username be removed from any achievement at any time, developers must abide by this. For users who share the their name with an everyday term (Bedtime, Fridge, Gloves, Griffin, etc.), this only applies if their likeliness is directly referenced.
 
 The use of banned users is strictly prohibited. Any achievement that includes a banned username should be updated promptly upon becoming aware of the ban.
+
+## AI-Generated Text Policy
+
+AI-generated text is **prohibited** in achievement and leaderboard titles and descriptions. Grammar tools may still be used to check text you wrote yourself.
+
+If you believe text is AI-generated, send an on-site DM to WritingTeam instead of raising it in public channels. WritingTeam will follow up privately with the author.
