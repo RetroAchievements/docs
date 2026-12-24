@@ -112,6 +112,7 @@ The team responsible for ensuring the overall quality of achievement sets: inclu
 - [Darky](https://retroachievements.org/user/Darky)
 - [KiwiTaco](https://retroachievements.org/user/KiwiTaco)
 - [Prims](https://retroachievements.org/user/Prims)
+- [rgavril](https://retroachievements.org/user/rgavril)
 - [Siallus](https://retroachievements.org/user/Siallus)
 - [Souzooka](https://retroachievements.org/user/Souzooka)
 - [siouxerskate](https://retroachievements.org/user/siouxerskate)
