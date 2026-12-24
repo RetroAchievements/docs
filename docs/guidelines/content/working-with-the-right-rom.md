@@ -35,7 +35,7 @@ Almost every game has multiple ROM versions available, sometimes dozens. Often t
 
 ## Preservation Groups
 
-[No-Intro](http://www.no-intro.org/) and [Redump](http://redump.org/) are the primary groups responsible for verifying clean dumps of console games, excluding all modifications and untrustworthy sources in the process. They offer dat files that can be used to verify your own dumps via a ROM manager. ROMs verified by these groups are preferred whenever possible, and can generally be identified by the following naming scheme:
+[No-Intro](http://www.no-intro.org/) and [Redump](http://redump.info/) are the primary groups responsible for verifying clean dumps of console games, excluding all modifications and untrustworthy sources in the process. They offer dat files that can be used to verify your own dumps via a ROM manager. ROMs verified by these groups are preferred whenever possible, and can generally be identified by the following naming scheme:
 
 **Game Name (Region) (Available Languages if Applicable) (Current Revision if Applicable)**  
 _**Example:** Diddy Kong Racing (USA) (En,Fr) (Rev 1)_
