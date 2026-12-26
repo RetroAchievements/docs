@@ -48,6 +48,7 @@ The following rules apply to all Junior Developers:
   - Junior Developers may practice RAM digging games for which they do not have a claim, but shall not publish any code notes
 - Will prioritize [resolving open tickets](#ticket-handling) over development of a new set. In particular, no new claim can be made while having any unaddressed tickets
 - If a Junior Developer needs to extend their claim beyond 3 months, they need to make a progress report on the official forum for the game in accordance with [Claims System rules for extending a claim](/guidelines/developers/claims-system#extending-a-claim). Moreover, prior to a second extension (at the six-month mark) as well as any further extension, a detailed progress report must be sent to the [Code Review Team](https://retroachievements.org/messages/create?to=CodeReviewTeam) for approval before the extension is made. The team may deny the extension in cases where progress is insufficient.
+- No AI usage is permitted for the purposes of set creation. This includes, but is not limited to: game reverse engineering, code note creation, logic creation, and RAScript creation. If clarification is needed on what may or may not be allowed, please contact [Code Review Team](https://retroachievements.org/messages/create?to=CodeReviewTeam)
 
 There are restrictions on the type of claims you can make before graduation. You cannot:
 
