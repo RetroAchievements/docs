@@ -91,7 +91,7 @@ The steps involved in reinstatement will vary from user to user depending on the
 - Other QA issues that may have come up since developer status was removed.
 - Moderation warnings or actions the user may have received.
 
-When a user requests to be reinstated as a developer, DevCompliance first evaluates the user's situation as a whole, then determines whether direct reinstatement is possible or if retraining is in order. If direct reinstatement is not an option, or if DevCompliance hesitates on the matter, the team then discusses with the Code Review Team to determine the best way forward. From there, the options include reinstatement with light support, [Retraining](/docs/developer-docs/retraining) as full developer with special conditions and medium support from Code Reviewers, or admission into the [junior program](/docs/developer-docs/jr-dev-rules) with full support from Code Reviewers.
+When a user requests to be reinstated as a developer, DevCompliance first evaluates the user's situation as a whole, then determines whether direct reinstatement is possible or if retraining is in order. If direct reinstatement is not an option, or if DevCompliance hesitates on the matter, the team then discusses with the Code Review Team to determine the best way forward. From there, the options include reinstatement with light support, [Retraining](/developer-docs/retraining) as full developer with special conditions and medium support from Code Reviewers, or admission into the [junior program](/developer-docs/jr-dev-rules) with full support from Code Reviewers.
 
 _Note: Achievements edited by other developers will not count against a user seeking reinstatement._
 
