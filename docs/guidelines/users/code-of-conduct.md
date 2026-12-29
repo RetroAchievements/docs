@@ -65,6 +65,10 @@ If the [short version](#short-version) is not clear enough for you, here's a det
 
 The moderators will step in to cool things down if arguments start getting out of hand. Check below [how moderation works](#how-moderation-works).
 
+#### Conduct outside RetroAchievements
+
+Conduct outside RetroAchievements can be moderated when a user organizes or encourages action on our platform, such as brigading threads or mass-messaging staff, or repeatedly posts targeted harassment of a member or staff member of our community. Criticism of RetroAchievements or its staff elsewhere is not a violation on its own.
+
 ### Freedom of Speech
 
 If you just want to rant or dump derogatory comments about how we run things here, you're free to do that. But, as it's demotivating and wastes a lot of volunteers' time, we don't want it on our forums or Discord Server. There are plenty of options where you can do it around the Internet.
