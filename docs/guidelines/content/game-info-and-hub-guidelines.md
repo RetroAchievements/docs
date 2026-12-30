@@ -99,6 +99,7 @@ Game images are the displayed images on the game page, including the icon (aka m
 	- https://www.mobygames.com/
 - Arcade games may use flyers, since they don't have box art. One source for this is http://adb.arcadeitalia.net/default.php
 - Official box art should be used whenever possible. Fan-created box art may be used for hacks and homebrews.
+- AI-generated box art created from scratch is prohibited. Even if it was officially provided by the developer of a hack or homebrew game, it should still be replaced with fan-created box art.
 - North American box art is always preferred where it exists, followed by European box art. This is regardless of which regional versions are linked to the page.
 
 ### Screenshots
